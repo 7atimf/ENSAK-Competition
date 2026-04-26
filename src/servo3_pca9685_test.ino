@@ -112,6 +112,12 @@ void printStep(int stepNum, int s0Angle, int s2Angle, int s4Angle, int duration)
   Serial.print("° (");
   Serial.print(duration);
   Serial.println("s)");
+  Serial.print("S2 → ");
+  Serial.print(s2Angle);
+  Serial.println("°");
+  Serial.print("S4 → ");
+  Serial.print(s4Angle);
+  Serial.println("°");
 }
 
 void loop() {
